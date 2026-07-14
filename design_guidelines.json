@@ -1,0 +1,88 @@
+{
+  "theme": "dark",
+  "archetype": "Archetype 4: Swiss & High-Contrast",
+  "colors": {
+    "background": "#0A0A0A",
+    "surface": "#141414",
+    "border": "#2A2A2A",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A3A3A3",
+    "primary_accent": "#0055FF",
+    "primary_accent_hover": "#0044CC"
+  },
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "Inter",
+    "h1": "text-5xl sm:text-6xl tracking-tighter font-bold leading-tight",
+    "h2": "text-3xl sm:text-4xl tracking-tight font-semibold",
+    "h3": "text-xl sm:text-2xl tracking-tight font-medium",
+    "body": "text-base leading-relaxed text-gray-400"
+  },
+  "spacing_and_layout": {
+    "section_padding": "py-24 sm:py-32",
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "grid_strategy": "Bento Grid (gap-6 or gap-8) for services. Direct children only in grid.",
+    "alignment": "Optical alignment. Headings mostly left-aligned for strong Swiss grid feel."
+  },
+  "components": {
+    "buttons": "Shadcn Button. Primary uses #0055FF. High contrast text.",
+    "modal": "Shadcn Dialog for Contact Form. Must capture Name, Phone, Business, Message.",
+    "accordion": "Shadcn Accordion for FAQ.",
+    "inputs": "Shadcn Input and Textarea for lead form.",
+    "cards": "Flat background (#141414), 1px border (#2A2A2A), no shadow. Hover: border-white/30 and -translate-y-1 transition.",
+    "header": "Crystal Glass: bg-black/60 backdrop-blur-xl border-b border-white/10. Sticky top z-50.",
+    "icons": "lucide-react"
+  },
+  "sections": [
+    {
+      "name": "Header",
+      "details": "Logo left. Nav links center (hidden on mobile). CTA 'Book a Strategy Call' right."
+    },
+    {
+      "name": "Hero",
+      "details": "Headline: 'Your Brand Deserves More Than Random Posts'. H1 text. Minimalist, heavy left-aligned Swiss grid. Background hero image with heavy dark overlay (bg-black/70). Primary CTA to open modal."
+    },
+    {
+      "name": "Trust/Brands Strip",
+      "details": "Stylized text badges for: Jagdamba Jewellers, GG Jewel Palace, Fitfinity Gym, CAS Computers, Advocate Brijesh Mishra. Use a continuous slow marquee (react-fast-marquee)."
+    },
+    {
+      "name": "Case Study",
+      "details": "Highlight Advocate Brijesh Mishra. Metrics: 300 -> 5000 followers in 30 days, 10K -> 15M reach. Include a quote and the lawyer portrait image. Asymmetric layout."
+    },
+    {
+      "name": "Why Rockscale",
+      "details": "Highlight creator stats: 116K Instagram + 40K YouTube. Use the creator studio image."
+    },
+    {
+      "name": "Services",
+      "details": "3 sections: Personal Brand Growth, Business Growth Marketing, Corporate Brand & Performance Marketing. Use Bento grid layout with tight gaps."
+    },
+    {
+      "name": "How We Work",
+      "details": "5-step process. Vertical timeline or numbered large text cards (text-4xl for numbers)."
+    },
+    {
+      "name": "Shooting Support",
+      "details": "Highlight locations: Tinsukia, Dibrugarh, Jorhat + remote India."
+    },
+    {
+      "name": "Differentiator & FAQ",
+      "details": "Accordion for FAQ."
+    },
+    {
+      "name": "Footer & Sticky WhatsApp",
+      "details": "Massive typography for final CTA in Footer. Sticky WhatsApp icon in bottom right."
+    }
+  ],
+  "media_urls": {
+    "hero_background": "https://images.pexels.com/photos/1170412/pexels-photo-1170412.jpeg",
+    "case_study_portrait": "https://images.unsplash.com/photo-1662104935883-e9dd0619eaba?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBsYXd5ZXIlMjBwb3J0cmFpdHxlbnwwfHx8fDE3ODIyNDI1Mzl8MA&ixlib=rb-4.1.0&q=85",
+    "creator_studio": "https://images.unsplash.com/photo-1664277497095-424e085175e8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzZ8MHwxfHNlYXJjaHwxfHxjb250ZW50JTIwY3JlYXRvciUyMHN0dWRpbyUyMGNhbWVyYXxlbnwwfHx8fDE3ODIyNDI1Mzl8MA&ixlib=rb-4.1.0&q=85"
+  },
+  "testing_attributes": {
+    "rule": "All interactive and key informational elements MUST include a data-testid attribute in kebab-case. Example: data-testid='hero-cta-button'."
+  },
+  "instructions_to_main_agent": "Use exact media URLs provided. Do NOT use placeholders like via.placeholder.com. Ensure contact form modal saves data, shows the success state with the phone number 9508745370, and includes a WhatsApp click-to-chat link. Build as a single-page React app with Tailwind. Install required fonts (Outfit, Inter) via Google Fonts."
+}
+
